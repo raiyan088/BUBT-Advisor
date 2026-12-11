@@ -1,0 +1,257 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #222;
+    font-size: 15px;
+}
+
+.navbar {
+    background: #1f3a5f;
+    padding: 10px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+.navbar a:hover {
+    background: #2f5388;
+}
+
+.navbar .brand {
+    color: #fff;
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+.navbar .right {
+    margin-left: auto;
+}
+
+.badge {
+    background: #d9534f;
+    color: #fff;
+    border-radius: 10px;
+    padding: 1px 7px;
+    font-size: 12px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+.footer {
+    text-align: center;
+    color: #666;
+    padding: 20px;
+    font-size: 13px;
+}
+
+h2, h3 {
+    color: #1f3a5f;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid #d5d9de;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: #e8edf3;
+}
+
+form.box, .box {
+    background: #fff;
+    border: 1px solid #d5d9de;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin: 10px 0 4px;
+    font-weight: bold;
+}
+
+input[type=text], input[type=password], input[type=email], input[type=number], input[type=date], input[type=time], select, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+input[type=checkbox] {
+    width: auto;
+}
+
+button, .btn {
+    background: #1f3a5f;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+button:hover, .btn:hover {
+    background: #2f5388;
+}
+
+button.green {
+    background: #2e8b57;
+}
+
+button.red {
+    background: #c0392b;
+}
+
+button.gray, .btn.gray {
+    background: #777;
+}
+
+.msg {
+    padding: 10px 12px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+.msg.error {
+    background: #fdecea;
+    color: #a12622;
+    border: 1px solid #f5c2c0;
+}
+
+.msg.success {
+    background: #e6f4ea;
+    color: #1e6b3a;
+    border: 1px solid #b7dfc5;
+}
+
+.msg.warning {
+    background: #fff4e0;
+    color: #8a5a00;
+    border: 1px solid #f2d79b;
+}
+
+.status {
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 13px;
+    background: #e8edf3;
+}
+
+.status.Approved {
+    background: #d4edda;
+}
+
+.status.Revision {
+    background: #fde2c8;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.row > div {
+    flex: 1;
+    min-width: 200px;
+}
+
+.bar-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.bar-label {
+    width: 160px;
+}
+
+.bar-track {
+    flex: 1;
+    background: #e8edf3;
+    height: 20px;
+    border-radius: 3px;
+}
+
+.bar-fill {
+    background: #1f3a5f;
+    height: 20px;
+    border-radius: 3px;
+}
+
+.bar-count {
+    width: 40px;
+    text-align: right;
+}
+
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-box {
+    background: #fff;
+    border: 1px solid #d5d9de;
+    padding: 25px;
+    width: 320px;
+}
+
+.login-box button {
+    width: 100%;
+}
+
+.locked {
+    color: #999;
+}
+
+.sheet {
+    background: #fff;
+    border: 1px solid #999;
+    padding: 25px;
+}
+
+@media print {
+    .no-print {
+        display: none;
+    }
+    body {
+        background: #fff;
+    }
+    .sheet {
+        border: none;
+        padding: 0;
+    }
+}
